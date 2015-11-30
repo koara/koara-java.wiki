@@ -1,5 +1,5 @@
 Welcome to the koara-java wiki!
 
-````markdown
-The quick brown [fox](http://getfirefox.com) jumps *over* the `lazy` dog
+````html
+<p>The quick brown <a href="http://getfirefox.com">fox</a> jumps <strong>over the <code>lazy</code> dog</p>
 ````
