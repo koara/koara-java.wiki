@@ -1,4 +1,4 @@
-```
-This is an [image:internal image]
-This is an [image:inline image](http://www.koara.io/logo.png)
+```html
+<p>This is an <img src="" alt="internal image" /><br>
+This is an <img src="http://www.koara.io/logo.png" alt="inline image" /></p>
 ```
