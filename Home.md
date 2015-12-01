@@ -1,6 +1,9 @@
-```html
-<p>This is a simple paragraph.</p>
-
-<p>Use the return key for lines<br>
-that need a break.</p>
+```asciidoc
+= Heading 1
+== Heading 2
+=== Heading 3
+==== Heading 4
+===== Heading 5
+====== Heading 6
+\= A heading can be escaped like this.
 ```
