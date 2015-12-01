@@ -1,7 +1,5 @@
-```html
-<p>Inline <code>code</code> works with backticks.</p>
-
-<pre><code>function greeting() {
-  console.log(&quot;Hello World&quot;);
-}</code></pre>
+```
+> Blockquote 1
+>> Blockquote 2
+>>> Blockquote 3
 ```
