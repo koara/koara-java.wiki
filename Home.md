@@ -1,10 +1,23 @@
-```
-- Item 1
-- Item 2
-    - Item 2A
-    - Item 2B
-1. Item 1
-2. Item 2
-    1. Item 2A
-    2. Item 2B
+```html
+<ul>
+  <li>Item 1</li>
+  <li>
+    <p>Item 2</p>
+    <ul>
+      <li>Item 2A</li>
+      <li>Item 2B</li>
+    </ul>
+  </li>
+</ul>
+
+<ol>
+  <li>Item 1</li>
+  <li>
+    <p>Item 2</p>
+    <ol>
+      <li>Item 2A</li>
+      <li>Item 2B</li>
+    </ol>
+  </li>
+</ol>
 ```
