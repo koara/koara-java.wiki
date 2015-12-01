@@ -1,6 +1,6 @@
 ```
-This is a simple paragraph.
+<p>This is a simple paragraph.</p>
 
-Use the return key for lines
-that need a break.
+<p>Use the return key for lines<br>
+that need a break.</p>
 ```
