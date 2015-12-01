@@ -1,5 +1,11 @@
-```
-> Blockquote 1
->> Blockquote 2
->>> Blockquote 3
+```html
+<blockquote>
+  <p>Blockquote 1</p>
+  <blockquote>
+    <p>Blockquote 2</p>
+    <blockquote>
+      <p>Blockquote 3</p>
+    </blockquote>
+  </blockquote>
+</blockquote>
 ```
