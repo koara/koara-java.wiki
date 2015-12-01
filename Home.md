@@ -1,9 +1,7 @@
 ```
-Inline `code` works with backticks. You can also create a fenced code block
+<p>Inline <code>code</code> works with backticks.</p>
 
-``
-function greeting() {
-  console.log("Hello World");
-}
-``
+<pre><code>function greeting() {
+  console.log(&quot;Hello World&quot;);
+}</code></pre>
 ```
