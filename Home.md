@@ -1,6 +1,9 @@
-```html
-<p>Koara supports <strong>strong</strong> and <em>emphasis</em></p>
+```
+Inline `code` works with backticks. You can also create a fenced code block
 
-<p>You can format <strong>more then<br>
-one line</strong></p>
+``
+function greeting() {
+  console.log("Hello World");
+}
+``
 ```
